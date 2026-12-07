@@ -49,6 +49,14 @@ node scripts/browser-check.mjs       # 25 маршрутов × 8 разреше
 node scripts/interaction-check.mjs   # меню, тесты, лайтбокс, прогресс чтения, прямые ссылки
 ```
 
+Обе проверки принимают `BASE_URL`, поэтому тот же набор можно прогнать по опубликованному сайту:
+
+```bash
+$env:BASE_URL='https://brevnocar.github.io/great-northern-war/'   # PowerShell
+node scripts/browser-check.mjs
+node scripts/interaction-check.mjs
+```
+
 ## Как устроена маршрутизация
 
 Сайт использует `BrowserRouter` с абсолютным `base: '/great-northern-war/'`. GitHub Pages не умеет переписывать адреса, поэтому плагин `pagesRoutes()` в `vite.config.ts` при сборке копирует `index.html` в папку каждого реального маршрута и создаёт `dist/404.html` для неизвестных путей. Так `https://brevnocar.github.io/great-northern-war/poltava/quiz` отвечает 200 и при прямом открытии, и после перезагрузки.

@@ -17,7 +17,7 @@ for (const id of [
   }
 }
 
-const BASE = 'http://localhost:4173/great-northern-war';
+const BASE = process.env.BASE_URL || 'http://localhost:4173/great-northern-war';
 const results = [];
 function check(name, ok, detail = '') {
   results.push({ name, ok, detail });

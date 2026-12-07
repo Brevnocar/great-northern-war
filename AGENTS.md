@@ -148,7 +148,7 @@ node scripts/gen-docs.mjs
 
 1. `npx tsc -b` — без ошибок.
 2. `npx vite build` — успешно, в `dist/` появились папки всех маршрутов.
-3. `node scripts/serve-dist.mjs 4173` + `node scripts/browser-check.mjs` — отчёт без проблем (кроме ожидаемого сетевого 404 на тестовом несуществующем маршруте).
+3. `node scripts/serve-dist.mjs 4173` + `node scripts/browser-check.mjs` — отчёт без проблем (кроме ожидаемого сетевого 404 на тестовом несуществующем маршруте). Для проверки живого сайта задайте `BASE_URL=https://brevnocar.github.io/great-northern-war/`.
 4. `node scripts/interaction-check.mjs` — 20/20.
 5. Разрешения: 2560×1440, 1920×1080, 1600×900, 1366×768, 768×1024, 390×844, 375×812, 360×800.
 6. Прямое открытие и перезагрузка вложенного маршрута (например, `/poltava/quiz`) — статус 200, тест отрисован.
