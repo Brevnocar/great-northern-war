@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.tmp-*/
+*.tsbuildinfo
+
+# исходники изображений и шрифтов, промежуточные данные
+_downloads/
+_fonts/
+_geo/
+_research/
+_shots/
+_shots-*/
+
+# временные скрипты и отладочные файлы
+_*.mjs
+_*.png
+*.log
