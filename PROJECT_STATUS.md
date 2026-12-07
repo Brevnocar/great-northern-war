@@ -6,7 +6,7 @@
 
 - Сайт: https://brevnocar.github.io/great-northern-war/
 - Репозиторий: https://github.com/Brevnocar/great-northern-war
-- Публикация: GitHub Actions, workflow «Deploy to GitHub Pages», run 47889717769 — build и deploy завершились успешно.
+- Публикация: GitHub Actions, workflow «Deploy to GitHub Pages»; последний деплой — run 47893828230, build и deploy завершились успешно.
 
 ## Что сделано
 
