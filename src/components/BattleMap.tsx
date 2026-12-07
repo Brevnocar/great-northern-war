@@ -718,13 +718,14 @@ function PoltavaMap() {
           y={462}
           width="16"
           height="16"
-          fill="#cdb98d"
+          fill={i < 2 ? '#cdb98d' : 'none'}
           stroke="#3a3a30"
           strokeWidth="1"
+          strokeDasharray={i < 2 ? undefined : '3 3'}
         />
       ))}
       <Label x={560} y={500} anchor="middle" size={8.4} mono fill="#3a3a30">
-        4 ПОПЕРЕЧНЫХ РЕДУТА
+        ЕЩЁ 4 РЕДУТА · 2 ДОСТРОЕНЫ
       </Label>
 
       {/* Swedish attack */}
