@@ -1,12 +1,12 @@
 # Состояние проекта
 
-**Дата:** 7 декабря 2026
+**Дата:** 8 декабря 2026
 **Версия:** 1.0.0
 **Статус:** опубликовано на GitHub Pages и проверено на живом сайте.
 
 - Сайт: https://brevnocar.github.io/great-northern-war/
 - Репозиторий: https://github.com/Brevnocar/great-northern-war
-- Публикация: GitHub Actions, workflow «Deploy to GitHub Pages»; последний деплой — run 47893828230, build и deploy завершились успешно.
+- Публикация: GitHub Actions, workflow «Deploy to GitHub Pages»; сборка и деплой проходят успешно при каждом пуше в `main`.
 
 ## Что сделано
 
@@ -52,7 +52,7 @@
 - `npx tsc -b` — без ошибок.
 - `npx vite build` — успешно; сборка содержит все маршруты.
 
-**Живой сайт** (`https://brevnocar.github.io/great-northern-war/`, 7 декабря 2026):
+**Живой сайт** (`https://brevnocar.github.io/great-northern-war/`, 8 декабря 2026):
 
 - `/`, `/poltava/quiz`, `/lesnaya/map`, `/sources` — статус 200; `/nonexistent-route` — 404.
 - `BASE_URL=https://brevnocar.github.io/great-northern-war/ node scripts/browser-check.mjs` — 25 маршрутов × 8 разрешений (2560×1440, 1920×1080, 1600×900, 1366×768, 768×1024, 390×844, 375×812, 360×800):
